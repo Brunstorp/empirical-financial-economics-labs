@@ -102,5 +102,5 @@ for model_name in models:
     plt.xlabel('Date')
     plt.ylabel('Volatility')
     plt.show()
-xw
+
 # %%
